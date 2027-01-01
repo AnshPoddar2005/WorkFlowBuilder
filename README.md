@@ -44,9 +44,7 @@ A no-code / low-code web application for visually designing, validating, and exe
 
 ---
 
-## Project Structure
 
-```
 workflow-builder/
 │
 ├── frontend/              # React app (workflow UI + chat)
