@@ -1,19 +1,34 @@
-# Workflow Builder (React + FastAPI)
+# Workflow Builder
 
-A **No-Code/Low-Code web application** that enables users to visually create and interact with intelligent workflows.
-Users can drag-and-drop components (Query, Knowledge Base, LLM Engine, Output) to build custom AI workflows and then interact with them through a chat interface.
+![React](https://img.shields.io/badge/Frontend-React.js%20%7C%20React%20Flow-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/Vector%20Store-ChromaDB-orange?style=flat-square)
+![Docker](https://img.shields.io/badge/Deployment-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+A no-code / low-code web application for visually designing, validating, and executing custom AI workflows. Drag and drop modular nodes (**User Query**, **Knowledge Base**, **LLM Engine**, **Output**) onto an interactive canvas, connect them, and chat with the resulting pipeline in real time.
 
 ---
 
 ## Features
 
-* **Drag & Drop Workflow Builder** with [React Flow](https://reactflow.dev/)
-* **Chat Interface** for querying workflows
-* **Knowledge Base**: Upload PDFs → Extract text → Generate embeddings → Store in [ChromaDB](https://www.trychroma.com/)
-* **LLM Integration**: [OpenAI GPT](https://platform.openai.com/) / Gemini + optional web search (SerpAPI/Brave)
-* **PostgreSQL Database** for persistence (workflows, metadata, chat logs)
-* **FastAPI Backend** for orchestrating workflows
-* **Dockerized Deployment** (frontend + backend)
+- **Visual Workflow Canvas:** Drag-and-drop node editor powered by **React Flow** to wire custom AI pipelines.
+- **RAG Knowledge Base:** Upload PDFs → extract text via **PyMuPDF** → generate embeddings → store & retrieve context from **ChromaDB**.
+- **Flexible LLM Engine:** Integrates with **OpenAI GPT** and **Google Gemini**, with optional real-time web search (**SerpAPI** / **Brave Search**).
+- **Interactive Chat Interface:** Validate workflows with **Build Stack** and query them immediately via **Chat with Stack**.
+- **Persistent Storage:** **PostgreSQL** stores workflows, document metadata, and chat logs.
+- **Containerized Setup:** One-command multi-service deployment using **Docker Compose**.
+
+---
+
+## Architecture
+
+```text
+┌─────────────┐     ┌───────────────────────┐     ┌──────────────────┐     ┌────────┐
+│ User Query  │ ──▶ │ Knowledge Base (opt.) │ ──▶ │    LLM Engine    │ ──▶ │ Output │
+└─────────────┘     │  (PDF → ChromaDB RAG) │     │ (GPT/Gemini+Web) │     └────────┘
+                    └───────────────────────┘     └──────────────────┘
+
 
 ---
 
@@ -59,8 +74,9 @@ workflow-builder/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/workflow-builder.git
-cd workflow-builder
+git clone [https://github.com/AnshPoddar2005/WorkFlowBuilder.git](https://github.com/AnshPoddar2005/WorkFlowBuilder.git)
+cd WorkFlowBuilder
+
 ```
 
 ---
@@ -158,12 +174,6 @@ This will spin up:
 
 ---
 
-## Screenshots
-
-*(Add screenshots of your UI once you run the app — e.g., workflow builder and chat interface.)*
-
----
-
 ## Roadmap
 
 * [ ] User authentication
@@ -174,14 +184,7 @@ This will spin up:
 
 ---
 
-## License
-
-This project is licensed under the MIT License.
-
----
-
 ## Author
 
-* Developed as part of **AI Planet assignment**
-* Built with ❤️ using React + FastAPI
+* Ansh Poddar
 
