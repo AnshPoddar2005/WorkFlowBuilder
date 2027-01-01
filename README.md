@@ -143,9 +143,7 @@ OPENAI_API_KEY=your_openai_api_key
 DATABASE_URL=postgresql://username:password@localhost:5432/workflow_db
 ```
 
-*(Optional)*: Add keys for SerpAPI or Brave search.
 
----
 
 ### 6. Run with Docker (optional)
 
